@@ -1,4 +1,5 @@
 # Welcome to the opencart-shurjopay-3.x.x wiki!
+Please check your browser.
 
 # Auto Session timeout problem solved here
 
