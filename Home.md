@@ -9,3 +9,10 @@ code: setcookie($config->get('session_name'), $session->getId(), ini_get('sessio
 * catalog/controller/startup/session.php
 
 Code: setcookie($this->config->get('session_name'), $this->session->getId(), ini_get('session.cookie_lifetime'), ini_get('session.cookie_path').'SameSite=None', ini_get('session.cookie_domain'),true,true);
+
+
+
+I removed the template cache, SASS. [ok]
+clear and refresh in modifications [ok]
+clear cache addon chrome [ok]
+and private mode [ok]
