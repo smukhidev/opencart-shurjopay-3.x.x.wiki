@@ -1,0 +1,10 @@
+# Welcome to the opencart-shurjopay-3.x.x wiki!
+
+# Auto Session timeout problem solved here
+
+* system/framework.php
+code: setcookie($config->get('session_name'), $session->getId(), ini_get('session.cookie_lifetime'), ini_get('session.cookie_path').'; SameSite=None', ini_get('session.cookie_domain'),true,true);
+
+* catalog/controller/startup/session.php
+
+Code: setcookie($this->config->get('session_name'), $this->session->getId(), ini_get('session.cookie_lifetime'), ini_get('session.cookie_path').'SameSite=None', ini_get('session.cookie_domain'),true,true);
